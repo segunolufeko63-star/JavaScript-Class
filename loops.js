@@ -101,3 +101,7 @@ while (x <= 20){
 //     console.log(y);
 //     y--;
 // }
+for (let i = 3; i <= 5; i++) {
+    console.log("Lap" + i);
+}
+

@@ -130,3 +130,4 @@ const results = products.filter (p => p.name.toLowerCase().includes(searchTerm.t
 console.log(cheap)
 console.log(available)
 console.log(results)
+

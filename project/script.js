@@ -11,3 +11,5 @@ function show() { countEl.textContent = count; }
 plusBtn.addEventListener("click", () => { count++; show(); });
 minusBtn.addEventListener("click", () => { count--; show(); });
 resetBtn.addEventListener("click", () => { count = 0; show(); });
+
+restore 

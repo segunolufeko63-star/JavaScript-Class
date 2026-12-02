@@ -30,3 +30,5 @@ console.log("this is the dice num " + roll)
 // A random item for an array
 const tips = ["Drink water", "Take a break", "Stretch"];
 const pick = tips[Math.floor(Math.random() * tips.length)];
+
+wsg 
